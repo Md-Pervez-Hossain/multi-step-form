@@ -41,6 +41,9 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+
+  /* Custom box shadow */
+  --shadow-primary: 0 0 10px rgba(209, 213, 219, 0.4);
 }
 
 :root {

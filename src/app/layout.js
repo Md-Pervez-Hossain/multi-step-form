@@ -1,15 +1,16 @@
-import { Geist, Geist_Mono } from "next/font/google";
-
+import { Inter, Fira_Mono } from "next/font/google";
 import "../app/globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
+  weight: ["400", "700"], // Specify weights explicitly
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const firaMono = Fira_Mono({
+  variable: "--font-fira-mono",
   subsets: ["latin"],
+  weight: ["400", "700"], // Must specify weights here!
 });
 
 export const metadata = {
@@ -20,9 +21,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${inter.variable} ${firaMono.variable} antialiased`}>
         {children}
       </body>
     </html>
